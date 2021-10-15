@@ -10,6 +10,6 @@
 * [分组隔离](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/分组隔离)
 * [权重调整](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/权重调整)
 * [扩展性设计](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/扩展性设计)
-* [开放RESTful API](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/开放RESTful API)
+* [开放RESTful API](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/%E5%BC%80%E6%94%BERESTful%20API)
 * [控制台](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/控制台)
 
