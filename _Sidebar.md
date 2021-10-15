@@ -1,5 +1,5 @@
 ## 文档
-* [简介](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/简介)
+* [简介](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/Home)
 * [快速入门](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/快速入门)
 * [多注册中心支持](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/多注册中心支持)
 * [条件规则详解](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/条件规则详解)
