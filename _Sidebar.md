@@ -1,0 +1,15 @@
+## 文档
+* [简介](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/简介)
+* [快速入门](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/快速入门)
+* [多注册中心支持](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/多注册中心支持)
+* [条件规则详解](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/条件规则详解)
+* [规则配置](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/规则配置)
+* [服务注册](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/服务注册)
+* [服务发现](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/服务发现)
+* [服务路由](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/服务路由)
+* [分组隔离](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/分组隔离)
+* [权重调整](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/权重调整)
+* [扩展性设计](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/扩展性设计)
+* [开放RESTful API](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/开放RESTful API)
+* [控制台](https://github.com/leonside/springleaf-cloud-smart-discovery/wiki/控制台)
+
